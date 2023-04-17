@@ -1,5 +1,6 @@
 # Easier understanding of commits
 Say you have a large change you are working on or are reviewing. Our system will provide a way to see structural changes instead of a list of modified files. I see this being implemented directly in a commit change window as an additional dropdown menu:
+
 ![commit history](https://user-images.githubusercontent.com/45592678/232504170-62eb9815-c293-4c31-8d05-8832b4244e14.png)
 
 # IDE scripting & simple language extensions

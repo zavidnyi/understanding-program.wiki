@@ -1,2 +1,2 @@
 # Easier understanding of commits
-Say you have a large change you are working on or are reviewing. Our system will provide a way to see structural changes instead of a list of modified files. I see this being implemented directly
+Say you have a large change you are working on or are reviewing. Our system will provide a way to see structural changes instead of a list of modified files. I see this being implemented directly in a commit change window as an additional dropdown menu:

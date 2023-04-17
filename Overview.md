@@ -1,3 +1,3 @@
-The general and vague goal of this project is to provide a better software development experience by understanding the code that the user writes.
+The general and vague goal of this project is to provide a better software development experience by understanding the code that the user writes. From my experience, I believe it would be done best via a plugin for the IntelliJ platform
 
 In particular, I want to build an extensible system that knows the difference between rename refactoring and new class creation and can provide you with some insights based on that. For example, this could be used for a structured list of commit modifications (see more examples at [Use Cases](https://github.com/zavidnyi/understanding-program/wiki/Use-cases))
